@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sistem Informasi Surat</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #f4f6f8;
+    }
+
+    header {
+      background-color: #2f80ed;
+      color: white;
+      padding: 15px 25px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background-color: #1f2933;
+      min-height: 100vh;
+      padding-top: 20px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #cbd5e1;
+      padding: 12px 20px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .sidebar a:hover {
+      background-color: #374151;
+      color: #ffffff;
+    }
+
+    /* Content */
+    .content {
+      flex: 1;
+      padding: 25px;
+    }
+
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 18px;
+      color: #1f2933;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table th, table td {
+      border: 1px solid #e5e7eb;
+      padding: 10px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    table th {
+      background-color: #f1f5f9;
+    }
+
+    /* Form */
+    form label {
+      display: block;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    form input, form textarea, form select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #cbd5e1;
+    }
+
+    form button {
+      margin-top: 15px;
+      padding: 10px 15px;
+      background-color: #2f80ed;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background-color: #2563eb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  Sistem Informasi Surat
+</header>
+
+<div class="container">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="#">Dashboard</a>
+    <a href="#">Surat Masuk</a>
+    <a href="#">Surat Keluar</a>
+    <a href="#">Disposisi</a>
+    <a href="#">Arsip Surat</a>
+    <a href="#">Pengaturan</a>
+    <a href="#">Logout</a>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+
+    <div class="card">
+      <h2>Data Surat Masuk</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>No Surat</th>
+            <th>Tanggal</th>
+            <th>Pengirim</th>
+            <th>Perihal</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>SM-001</td>
+            <td>10-12-2025</td>
+            <td>Dinas Pendidikan</td>
+            <td>Undangan</td>
+            <td>Diterima</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>SM-002</td>
+            <td>12-12-2025</td>
+            <td>Kecamatan</td>
+            <td>Pemberitahuan</td>
+            <td>Diproses</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Tambah Surat Masuk</h2>
+      <form>
+        <label>No Surat</label>
+        <input type="text" placeholder="Masukkan nomor surat" />
+
+        <label>Tanggal Surat</label>
+        <input type="date" />
+
+        <label>Pengirim</label>
+        <input type="text" placeholder="Nama pengirim" />
+
+        <label>Perihal</label>
+        <textarea placeholder="Perihal surat"></textarea>
+
+        <label>Status</label>
+        <select>
+          <option>Diterima</option>
+          <option>Diproses</option>
+          <option>Selesai</option>
+        </select>
+
+        <button type="submit">Simpan Surat</button>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  © 2025 Sistem Informasi Surat
+</footer>
+
+</body>
+</html>
